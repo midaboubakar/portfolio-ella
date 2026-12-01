@@ -1,0 +1,7 @@
+Dépose ici tes captures d’écran de la veille, en PNG :
+
+  feedly.png            -> capture de Feedly (les articles du jour)
+  google-alertes.png    -> capture de Google Alertes (l’alerte ou le mail reçu)
+
+Elles s’afficheront automatiquement dans la section Veille technologique du site.
+Garde le dossier "captures" à côté de index.html et style.css quand tu mets le site en ligne.
