@@ -807,3 +807,5 @@ main section p{max-width:72ch}
 .plist .lcard::before,#skills .sk::before{display:none!important}
 /* Pas de trait bleu au-dessus des blocs, en carrousel comme en vue liste */
 .sk::before,.lcard::before,.fc>.sk::before{display:none!important}
+/* « Accueil » n'apparaît plus dans le menu : le badge EM mène déjà à l'accueil */
+.nav nav a[href="#accueil"]{display:none!important}

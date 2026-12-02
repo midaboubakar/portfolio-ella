@@ -20,7 +20,7 @@
 <header class="nav">
   <a class="mono" href="#accueil" aria-label="Accueil – Ella Midjiyawa Mohamadou Aboubakar">EM</a>
   <button type="button" id="menu-btn" class="menubtn" aria-expanded="false" aria-controls="menu-nav" aria-label="Ouvrir le menu"><span></span><span></span><span></span></button>
-  <nav id="menu-nav" aria-label="Navigation principale"><a href="#accueil">Accueil</a><a href="#profil">À propos de moi</a><a href="#bts-sio">BTS SIO</a><a href="#parcours">Parcours</a><a href="#competences">Compétences</a><a href="#projets">Projets</a><a href="#veille">Veille</a>
+  <nav id="menu-nav" aria-label="Navigation principale"><a href="#profil">À propos de moi</a><a href="#bts-sio">BTS SIO</a><a href="#parcours">Parcours</a><a href="#competences">Compétences</a><a href="#projets">Projets</a><a href="#veille">Veille</a>
     <div class="dd"><button type="button" class="ddbtn" aria-haspopup="true" aria-expanded="false">Documents</button><div class="ddm"><a href="#cv">Mon CV</a><a href="#synthese">Tableau de synthèse</a><a href="#parcours" data-pane="cert">Certifications</a></div></div>
     <a href="#contact">Contact</a>
   </nav>
@@ -84,7 +84,7 @@
     <div class="seg ptabs" role="group" aria-label="Type de parcours"><button type="button" class="s-form" data-p="formation" aria-pressed="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11.5V16c0 1.5 3 3 6 3s6-1.5 6-3v-4.5"/></svg>Formations</button><button type="button" class="s-stage" data-p="stage" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 13h18"/></svg>Stages</button><button type="button" class="s-cert" data-p="cert" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="M8.5 14.5L7 22l5-3 5 3-1.5-7.5"/></svg>Certifications</button></div>
     <div class="tl" id="tl-formation">
       <article class="ev2" data-t="formation"><div class="card"><span class="date">Depuis sept. 2026</span><h3>BTS SIO, option SLAM</h3><p class="meta">H3 Hitema, Paris 15e</p><p>Option Solutions logicielles et applications métiers.</p></div></article>
-      <article class="ev2" data-t="formation"><div class="card"><h3>ESTYA University</h3><p class="meta">Formation</p></div></article>
+      <article class="ev2" data-t="formation"><div class="card"><h3>ESTYA University</h3><p class="meta">BTS SIO, option SLAM · 15 rue du Louvre, 75001 Paris</p></div></article>
     </div>
     <div class="tl" id="tl-stage" hidden>
       <article class="ev2 soon" data-t="stage"><div class="card"><span class="date">À venir · Déc. 2026 – Janv. 2027</span><h3>Stage de développement web</h3><p class="meta">Entreprise à confirmer</p><p>Application de mes compétences en développement web, en équipe et sur des projets concrets.</p></div></article>
@@ -95,10 +95,9 @@
         <ul class="liste"><li>Optimisation d’un site e-commerce par l’intégration et la configuration de plugins.</li><li>Amélioration de fonctionnalités existantes et de l’expérience utilisateur.</li></ul><div class="techs" data-chips="WordPress,Plugins"></div><div class="acts"><button type="button" class="att" data-av="ecom">Voir l’attestation de stage</button><button type="button" class="att" data-att="ecom">Télécharger l’attestation</button></div></div></article>
     </div>
     <div class="tl" id="tl-cert" hidden>
-      <article class="ev2" data-t="cert"><div class="card"><div class="techs" data-chip="MySQL"></div><h3>MySQL</h3><p class="meta">OpenClassrooms</p><a class="btn ghost sm cert" data-cert="mysql" href="#">Voir la certification</a></div></article>
+      <article class="ev2" data-t="cert"><div class="card"><div class="techs" data-chip="MySQL"></div><h3>MySQL</h3><p class="meta">OpenClassrooms</p><a class="btn ghost sm cert" data-cert="mysql" href="#">Voir la formation</a></div></article>
       <article class="ev2" data-t="cert"><div class="card"><div class="techs" data-chip="Linux"></div><h3>Ligne de commande Linux</h3><p class="meta">OpenClassrooms</p><a class="btn ghost sm cert" data-cert="linux" href="#">Voir la certification</a></div></article>
-      <article class="ev2" data-t="cert"><div class="card"><div class="techs" data-chip="Qlik"></div><h3>Qlik</h3><p class="meta">Certification</p><a class="btn ghost sm cert" data-cert="qlik" href="#">Voir la certification</a></div></article>
-    </div>
+      </div>
   </section>
 
   <section id="competences">
@@ -276,7 +275,7 @@ function chip(n){var t=T[n]||[n.slice(0,2),"#6b7a99"];return '<span class="tech"
 function chips(a){return a.map(chip).join("");}
 function chipb(n){var h=chip(n).replace('<span class="tech">','<button type="button" class="tech tbtn" data-tech="'+n+'">');return h.slice(0,h.lastIndexOf("</span>"))+"</button>";}
 
-var SK=[["Front",["HTML / CSS","JavaScript","React.js"]],["Back",["PHP","Symfony","Java","WordPress"]],["API",["Node.js","Express.js","JWT","Postman"]],["Database",["MySQL","MongoDB"]],["Data",["Python","Jupyter Notebook","pandas","Power BI","Qlik","Excel"]],["Outils",["Git","Docker","Linux"]]];
+var SK=[["Front",["HTML / CSS","JavaScript","React.js"]],["Back",["Symfony","Java","WordPress"]],["API",["Node.js","Express.js","JWT","Postman"]],["Database",["MySQL","MongoDB"]],["Data",["Python","Jupyter Notebook","pandas","Power BI"]],["Outils",["Git","Docker","Linux"]]];
 var SC={Front:"#38bdf8",Back:"#a78bfa",API:"#34d399",Database:"#fbbf24",Data:"#f472b6",Outils:"#fb923c"},
 SI={Front:'<rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/>',Back:'<rect x="3" y="3" width="18" height="7" rx="2"/><rect x="3" y="14" width="18" height="7" rx="2"/><path d="M7 6.5h.01M7 17.5h.01"/>',API:'<path d="M4 8h13l-3-3M20 16H7l3 3"/>',Database:'<ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v6c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 11v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/>',Data:'<path d="M4 20V10M10 20V4M16 20v-7M2 20h20"/>',Outils:'<path d="M14.5 6.5a4 4 0 0 0-5 5L3 18l3 3 6.5-6.5a4 4 0 0 0 5-5l-2.5 2.5-2-2z"/>'};
 document.getElementById("skills").innerHTML=SK.map(function(g){return '<div class="bloc sk" style="--sc:'+(SC[g[0]]||"#6366f1")+'"><div class="skh"><span class="ski"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+(SI[g[0]]||"")+'</svg></span><h3>'+g[0]+'</h3><span class="skn">'+g[1].length+'</span></div><div class="techs">'+(g[1].length?g[1].map(chipb).join(""):'<span class="meta">À compléter</span>')+'</div></div>';}).join("");
@@ -289,8 +288,6 @@ var P=[
  {t:"Gestion de championnat (React)",m:"Projet React · maquette et application",d:"Application web de gestion de championnats développée avec React. La maquette prévoit six pages : Accueil, Équipes, Championnats, Résultats des matchs, Classement et Connexion.",k:["React.js","JavaScript"],c:["B2.1 Concevoir et développer une solution applicative"],maq:true,l:"",cat:"Front-end · React",f:["Maquette de 6 pages : Accueil, Équipes, Championnats, Résultats des matchs, Classement, Connexion","Cartes d’équipes : logo, stade et date de création","Résultats : équipes, score et journée"]},
  {t:"Jeu Pokémon en Java",m:"ESTIAM, Lyon · jeu en console, 2024",d:"Jeu de combat Pokémon en Java, en console, pour deux joueurs : chacun donne son nom et son argent, achète des Pokémon, choisit leurs attaques, puis ils s’affrontent en 3 manches. Le code est organisé en classes (Pokemon, Attaque, Joueur, Jeu).",k:["Java","POO"],c:["B2.1 Concevoir et développer une solution applicative","B2.3 Gérer les données"],l:"https://github.com/EmileSch19/Pokemon/tree/main/src/fr/estiam/jeupokemon",cat:"Java · Jeu en console",f:["Deux joueurs, avec leur nom et leur argent","Achat de Pokémon et choix des attaques","Combat en 3 manches","Code orienté objet : Pokemon, Attaque, Joueur, Jeu"]},
  {t:"Analyse de ventes",m:"Lyon · Avr. – Mai 2025",d:"Nettoyage d’un jeu de données de ventes avec pandas (valeurs manquantes, incohérences), calcul d’indicateurs clés et dashboard Power BI interactif d’aide à la décision.",k:["Python","pandas","Power BI"],c:["B2.3 Gérer les données"],l:"",cat:"Data · Python et Power BI",f:["Nettoyage avec pandas : valeurs manquantes et incohérences","Calcul d’indicateurs clés","Dashboard Power BI interactif d’aide à la décision"]},
- {t:"Maintenance de sites clients",m:"NGSTECH, Marseille · Mai – Juil. 2025",d:"Développement avec React.js et mise à jour de pages de sites clients : intégration, corrections, nouvelles fonctionnalités, suivi des performances et maintenance corrective.",k:["React.js","JavaScript"],c:["B2.2 Assurer la maintenance corrective ou évolutive d’une solution applicative","B1.3 Développer la présence en ligne de l’organisation"],l:"",cat:"Stage · React",f:["Intégration et corrections de pages de sites clients","Nouvelles fonctionnalités","Suivi des performances et maintenance corrective, avec moins d’incidents en production"]},
- {t:"Optimisation d’un site e-commerce",m:"Ecom Standard Company, Argenteuil · Déc. 2022 – Févr. 2023",d:"Intégration et configuration de plugins WordPress, amélioration de fonctionnalités existantes et de l’expérience utilisateur.",k:["WordPress","Plugins"],c:["B2.2 Assurer la maintenance corrective ou évolutive d’une solution applicative","B1.3 Développer la présence en ligne de l’organisation"],l:"",cat:"Stage · WordPress",f:["Intégration et configuration de plugins","Amélioration de fonctionnalités existantes","Meilleure expérience utilisateur"]}
 ];
 var g=document.getElementById("projets-grid");
 var GH=(document.querySelector(".hero .gi")||{outerHTML:""}).outerHTML;
@@ -431,7 +428,7 @@ tb.onclick=function(){window.scrollTo({top:0});};
 
 /* CV, attestation, effets */
 var SYNPDF="",SYNIMG="";
-var CVPDF="assets/CV_Ella_Midjiyawa.pdf",ATT={ecom:"",ngs:""},ATTIMG={ecom:"",ngs:""},CERT={mysql:"",linux:"",qlik:""},DL=null;
+var CVPDF="assets/CV_Ella_Midjiyawa.pdf",ATT={ecom:"",ngs:""},ATTIMG={ecom:"",ngs:""},CERT={mysql:"https://openclassrooms.com/fr/courses/6971126-implementez-vos-bases-de-donnees-relationnelles-avec-sql",linux:"",qlik:""},DL=null;
 (function(){
  var dl=document.getElementById("cvdlg"),a=document.getElementById("cv-a"),b=document.getElementById("cv-b");
  function openCv(){a.hidden=false;b.hidden=true;dl.showModal();}
