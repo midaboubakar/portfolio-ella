@@ -852,3 +852,32 @@ html,body{overflow-x:clip}
  .seg button svg{display:none}
  .ctitle{font-size:1.5rem}
 }
+/* Contraste des boutons (texte blanc : 4,5:1 minimum) */
+.btn{background:linear-gradient(135deg,#4f46e5,#5558e0)!important;border-color:transparent}
+/* Face avant : titre et catégorie visibles */
+.front .fcat{display:inline-block!important;margin-top:4px}
+.ftit{display:block;font:700 1.35rem/1.25 var(--fh);margin:0 0 6px;color:#fff;text-align:center;padding:0 8px}
+.front .fq{font-size:2.6rem!important;line-height:1;margin:4px 0 2px}
+/* À propos de moi : présentation dans une carte, identité en petites cases, parcours en étapes */
+#profil .pres{background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:30px;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:34px;align-items:start}
+#profil .lead{font-size:1.2rem;line-height:1.5;margin:0 0 10px}
+#profil .idt{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:16px 0 18px;list-style:none;padding:0}
+#profil .idt li{background:var(--soft);border-radius:14px;padding:12px 14px}
+#profil .idt li b{display:block;font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin:0 0 3px}
+#profil .idt li b::after{content:none!important}
+#profil .steps{padding-left:22px;gap:12px}
+#profil .steps li{padding:14px 16px;border-radius:16px}
+#profil .steps b{font-size:.74rem;letter-spacing:.06em;color:var(--accent)}
+@media (max-width:800px){#profil .pres{grid-template-columns:minmax(0,1fr);padding:22px}#profil .idt{grid-template-columns:1fr}}
+/* À propos de moi (version 2) : photo à côté de la présentation, étapes en frise horizontale */
+#profil .pres{grid-template-columns:minmax(0,1fr);gap:26px;position:relative;overflow:hidden}
+#profil .pres::before{content:"";position:absolute;right:-90px;top:-90px;width:280px;height:280px;border-radius:50%;background:radial-gradient(circle,rgba(124,92,255,.2),transparent 70%);pointer-events:none}
+#profil .abhead{display:grid;grid-template-columns:132px minmax(0,1fr);gap:24px;align-items:center}
+#profil .abphoto{width:132px;height:132px;border-radius:50%;object-fit:cover;border:3px solid var(--accent);box-shadow:0 0 0 6px var(--soft)}
+#profil .abhead .lead{margin:0}
+#profil .steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:0;padding:24px 0 0;border-top:1px solid var(--line);list-style:none}
+#profil .steps li{position:relative;padding:18px 14px 16px;border-radius:16px;background:var(--soft);font-size:.94rem;line-height:1.45}
+#profil .steps li::before{display:block!important;content:"";position:absolute;left:16px;top:-6px;width:11px;height:11px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px var(--surface);animation:none!important}
+#profil .steps li b{display:block;font-size:.72rem;letter-spacing:.07em;color:var(--accent);margin-bottom:6px}
+@media (max-width:900px){#profil .steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){#profil .abhead{grid-template-columns:1fr;justify-items:center;text-align:center}#profil .steps{grid-template-columns:minmax(0,1fr)}}
