@@ -1,7 +1,21 @@
-Dépose ici tes captures d’écran de la veille, en PNG :
+PORTFOLIO - Ella Midjiyawa Mohamadou Aboubakar (HTML et CSS)
 
-  feedly.png            -> capture de Feedly (les articles du jour)
-  google-alertes.png    -> capture de Google Alertes (l’alerte ou le mail reçu)
+Structure du dossier
+  index.html          la page (structure, contenu et petit script)
+  style.css           le design (couleurs, polices, mise en page, animations)
+  assets/             photo, aperçu et PDF du CV, maquettes du projet React
+  captures/           captures de la veille : feedly.png et google-alertes.png
 
-Elles s’afficheront automatiquement dans la section Veille technologique du site.
-Garde le dossier "captures" à côté de index.html et style.css quand tu mets le site en ligne.
+Pour l'ouvrir
+  Double-clique sur index.html. Garde tout le dossier ensemble : si style.css
+  ou assets/ sont déplacés, la page perd son design ou ses images.
+
+Pour le mettre en ligne
+  Glisse le dossier entier sur https://app.netlify.com/drop
+  (ou envoie-le sur GitHub Pages).
+
+Pour modifier
+  - Textes, projets, certifications : index.html (cherche le texte à changer)
+  - Couleurs, espaces, polices : style.css (variables en haut du fichier)
+  - Ton CV : remplace assets/CV_Ella_Midjiyawa.pdf et assets/cv-apercu.jpg
+  - Ta clé du formulaire de contact (Web3Forms) est dans index.html

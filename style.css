@@ -809,3 +809,46 @@ main section p{max-width:72ch}
 .sk::before,.lcard::before,.fc>.sk::before{display:none!important}
 /* « Accueil » n'apparaît plus dans le menu : le badge EM mène déjà à l'accueil */
 .nav nav a[href="#accueil"]{display:none!important}
+/* ===== Responsive mobile ===== */
+html,body{overflow-x:clip}
+.ring-scene{overflow:hidden}
+#skills-ring,#projets-grid{max-width:100%}
+@media (max-width:700px){
+ main{padding-left:5vw;padding-right:5vw}
+ .nav{padding-left:4vw;padding-right:4vw}
+ .hero{grid-template-columns:minmax(0,1fr);gap:28px}
+ .him{order:-1;justify-items:center}
+ .code{max-width:min(320px,88vw)}
+ .car{--cw:min(300px,72vw)}
+ .ring-scene{height:400px;perspective:1100px}
+ .ring{width:var(--cw)}
+ .ring .fc{height:370px}
+ .ctiles{grid-template-columns:1fr}
+ .cpanel{padding:22px 14px}
+ .crow{grid-template-columns:minmax(0,1fr)}
+ .mapbox{height:240px}
+ .tl{max-width:100%}
+ .ev2,.ev2:nth-child(even){width:100%;margin-left:0;padding:0 0 22px 0}
+ .tabs,.seg{width:100%;flex-wrap:wrap;justify-content:center}
+ .seg button{flex:1 1 auto;padding:8px 10px;font-size:.9rem}
+ .btn{padding:10px 18px}
+ h1{font-size:clamp(1.8rem,8vw,2.4rem)}
+ .plist{grid-template-columns:minmax(0,1fr)}
+ .grid3,.pgrid,.about{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:400px){
+ .ring-scene{height:380px}
+ .ring .fc{height:350px}
+ h2{font-size:1.4rem}
+}
+@media (max-width:700px){
+ .code{font-size:.66rem;white-space:pre;overflow-x:auto;max-width:100%;box-sizing:border-box}
+}
+@media (max-width:700px){
+ #top-btn{font-size:0;width:44px;height:44px;padding:0;display:grid;place-items:center;border-radius:50%}
+ #top-btn::after{content:"↑";font-size:1.1rem;line-height:1}
+ .seg{display:flex;gap:4px;padding:4px}
+ .seg button{flex:1 1 0;min-width:0;padding:8px 6px;font-size:.82rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+ .seg button svg{display:none}
+ .ctitle{font-size:1.5rem}
+}
