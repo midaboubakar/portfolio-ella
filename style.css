@@ -901,3 +901,9 @@ html,body{overflow-x:clip}
 :root[data-theme="light"] .tabs button,:root[data-theme="light"] .seg{background:#f6f7ff;border-color:#b5bce6}
 :root[data-theme="light"] .vtabs button[aria-selected="true"]{background:#4338ca;color:#fff;border-color:#4338ca}
 .vtabs{margin-bottom:18px}
+/* ===== Largeur : contenu centré et plus resserré ===== */
+main{max-width:1080px!important;padding-left:clamp(18px,4vw,48px)!important;padding-right:clamp(18px,4vw,48px)!important}
+.nav{padding-left:clamp(18px,4vw,48px)!important;padding-right:clamp(18px,4vw,48px)!important}
+footer{max-width:1080px;margin-left:auto!important;margin-right:auto!important;padding-left:18px;padding-right:18px}
+.tl,.cpanel{max-width:960px!important}
+.hero{gap:48px}
