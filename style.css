@@ -907,3 +907,6 @@ main{max-width:1080px!important;padding-left:clamp(18px,4vw,48px)!important;padd
 footer{max-width:1080px;margin-left:auto!important;margin-right:auto!important;padding-left:18px;padding-right:18px}
 .tl,.cpanel{max-width:960px!important}
 .hero{gap:48px}
+/* Captures des projets */
+.limg{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top;border-radius:12px;border:1px solid var(--line);margin:0 0 14px}
+#d-img{display:block;width:100%;max-height:320px;object-fit:cover;object-position:top;border-radius:10px;border:1px solid var(--line);margin-bottom:12px}
