@@ -865,5 +865,43 @@ document.querySelectorAll(".shot[data-shot]").forEach(function(f){
  }
 })();
 </script>
+<script>
+/* Compétences : cartes comme les réalisations (face colorée, retournement au clic) */
+(function(){
+ var ring=document.getElementById("skills-ring");if(!ring)return;
+ [].forEach.call(ring.children,function(fc){
+  if(fc.querySelector(".fci"))return;
+  var sk=fc.querySelector(".sk");if(!sk)return;
+  var h3=sk.querySelector("h3"),name=h3?h3.textContent:"";
+  var col=sk.style.getPropertyValue("--sc")||"#6366f1";
+  var icon=sk.querySelector(".ski"),cnt=sk.querySelector(".skn"),techs=sk.querySelector(".techs");
+  var n=techs?techs.children.length:0;
+  var fci=document.createElement("div");fci.className="fci";fci.style.setProperty("--sc",col);
+  var front=document.createElement("div");front.className="ff front";
+  front.style.background="linear-gradient(145deg,color-mix(in srgb,"+col+" 70%,#000),"+col+")";
+  if(icon)front.appendChild(icon.cloneNode(true));
+  var t=document.createElement("h3");t.className="sktitle";t.textContent=name;front.appendChild(t);
+  var c=document.createElement("span");c.className="skcount";c.textContent=n+(n>1?" technologies":" technologie");front.appendChild(c);
+  var fh=document.createElement("span");fh.className="fh";fh.textContent="Appuyez pour découvrir";front.appendChild(fh);
+  var back=document.createElement("div");back.className="ff back";
+  var bh=document.createElement("h3");bh.textContent=name;back.appendChild(bh);
+  if(techs)back.appendChild(techs);
+  fci.appendChild(front);fci.appendChild(back);
+  while(fc.firstChild)fc.removeChild(fc.firstChild);
+  fc.appendChild(fci);
+ });
+ var sx=0,sy=0;
+ ring.addEventListener("pointerdown",function(e){sx=e.clientX;sy=e.clientY;});
+ ring.addEventListener("click",function(e){
+  if(e.target.closest("[data-tech]"))return;
+  if(Math.hypot(e.clientX-sx,e.clientY-sy)>8)return;
+  var c=e.target.closest(".fc");if(!c||!c.classList.contains("act"))return;
+  c.classList.toggle("flip");
+ });
+ new MutationObserver(function(){
+  [].forEach.call(ring.children,function(c){if(!c.classList.contains("act")&&c.classList.contains("flip"))c.classList.remove("flip");});
+ }).observe(ring,{subtree:true,attributes:true,attributeFilter:["class"]});
+})();
+</script>
 </body>
 </html>
