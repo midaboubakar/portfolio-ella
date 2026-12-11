@@ -33,7 +33,7 @@
       <h1>Ella Midjiyawa <span class="ac">Mohamadou Aboubakar</span></h1>
       <p class="titre">Étudiant en BTS SIO option SLAM</p>
       <div class="defn"><p><b>BTS SIO</b> : Services Informatiques aux Organisations.</p><p><b>Option SLAM</b> : Solutions logicielles et applications métiers : la spécialité centrée sur la conception, le développement et la maintenance d’applications.</p></div>
-      <a class="btn" href="#projets">Voir mes projets</a><a class="btn ghost" href="#veille">Ma veille technologique</a><a class="btn ghost" href="#cv">Mon CV</a><a class="btn ghost" href="https://github.com/midaboubakar" target="_blank" rel="noreferrer"><svg class="gi" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg> GitHub</a>
+      <a class="btn" href="#projets">Voir mes projets</a><a class="btn ghost" href="#cv">Mon CV</a>
       
     </div>
     <div class="him"><div class="circle"><img class="photo" alt="Portrait d’Ella Midjiyawa Mohamadou Aboubakar" src="assets/photo.jpg"></div>
@@ -119,22 +119,24 @@
 
   <section id="veille"><h2>Veille technologique</h2>
     
-    <div class="vlist">
-      <div class="bloc vb"><h3>Quel est le but d’une veille technologique ?</h3>
+    <div class="tabs vtabs" role="tablist" aria-label="Sections de la veille"><button type="button" aria-selected="true" data-vt="0">Définition</button><button type="button" aria-selected="false" data-vt="1">Mon sujet</button><button type="button" aria-selected="false" data-vt="2">Méthode</button><button type="button" aria-selected="false" data-vt="3">Événements</button><button type="button" aria-selected="false" data-vt="4">À retenir</button></div>
+<div class="vpanel" data-vp="0"><div class="bloc vb"><h3>Qu’est-ce que la veille technologique ?</h3><p>La veille technologique consiste à suivre les évolutions techniques d’un domaine : outils, failles, méthodes, produits. Elle passe par la collecte, le tri et le partage d’informations, pour anticiper les changements et en mesurer l’effet sur un projet.</p><p>Elle fait partie de la veille stratégique, qui couvre aussi la concurrence et la réglementation.</p></div><div class="bloc vb"><h3>Quel est le but d’une veille technologique ?</h3>
         <div class="take">
           <div><b>Suivre les évolutions</b><span>Repérer les nouveautés techniques de mon domaine au fur et à mesure.</span></div>
           <div><b>Anticiper les risques</b><span>Connaître les failles et les menaces avant qu’elles ne touchent mes projets.</span></div>
           <div><b>Gagner du temps</b><span>Une collecte organisée évite de refaire les mêmes recherches.</span></div>
           <div><b>Progresser</b><span>Renforcer mes compétences et nourrir mes choix techniques.</span></div>
         </div></div>
-      <div class="bloc vb"><h3>Mon sujet : l’IA dans le développement web et ses failles de sécurité</h3>
+      </div>
+<div class="vpanel" data-vp="1" hidden><div class="bloc vb"><h3>Mon sujet : l’IA dans le développement web et ses failles de sécurité</h3>
         <p>Les assistants d’IA écrivent une part croissante du code web. Ils font gagner du temps, mais le code produit peut contenir des failles. L’IA sert aussi à repérer des vulnérabilités : en octobre 2026, une des deux failles critiques de PHP a été trouvée avec son aide, selon la presse.</p>
         <p>En SLAM, ce sujet me concerne directement. Je développe en PHP, Symfony, JavaScript ou Java, et je peux être tenté d’utiliser l’IA pour aller plus vite.</p>
         <p><strong>Problématique :</strong> l’IA rend-elle les applications web plus sûres ou plus vulnérables, et comment un développeur doit-il vérifier le code qu’elle produit ?</p>
         <p><strong>Pour y répondre, je regarde trois aspects :</strong></p>
         <ol class="liste"><li>L’IA écrit du code, avec quels défauts ? (vibe coding, étude Tenzai, rapport Veracode)</li><li>L’IA découvre des failles (Project Glasswing, failles PHP2Shell de PHP)</li><li>Quelles conséquences et quelles réactions ? (correctifs, sites hors ligne, bonnes pratiques)</li></ol>
         <ul class="tags"><li>Vibe coding</li><li>Code généré par l’IA</li><li>Failles PHP</li><li>Revue de code</li><li>Tests de sécurité</li></ul></div>
-      <div class="bloc vb"><h3>Quels outils pour ma veille ?</h3>
+      </div>
+<div class="vpanel" data-vp="2" hidden><div class="bloc vb"><h3>Quels outils pour ma veille ?</h3>
         <div class="take">
           <div><b>Feedly</b><span>Je regroupe des sites d’actualité informatique et sécurité, et je filtre par mots-clés.</span></div>
           <div><b>Google Alertes</b><span>Une alerte sur « IA code généré failles de sécurité » m’envoie les articles par mail. Je garde les pertinents.</span></div>
@@ -152,7 +154,7 @@
           <figure class="shot" hidden data-shot="google-alertes" data-alt="Google Alertes"><div class="ph">Capture d’écran à ajouter</div><figcaption><b>Google Alertes</b> : les articles les plus pertinents reçus par mail.</figcaption></figure>
         </div></div>
     </div>
-    <h3 class="tlt">Ce qu’il faut retenir en 2026</h3>
+<div class="vpanel" data-vp="3" hidden><h3 class="tlt">Ce qu’il faut retenir en 2026</h3>
     <div class="tl">
       <article class="ev2" data-t="veille"><div class="card"><span class="date">22 janvier 2026</span><h3>Vibe coding : cinq outils, 69 failles</h3><p>Une étude de la start-up Tenzai a fait créer trois applications à cinq outils de génération de code. Résultat : 69 failles, dont une demi-douzaine critiques, surtout dans la logique métier et les autorisations des API. En revanche, aucune faille SQLi ou XSS exploitable.</p><a class="btn ghost sm" href="https://www.lemondeinformatique.fr/cybersecurite-conformite/2026-01-22-les-outils-de-vibe-coding-generent-aussi-des-failles" target="_blank" rel="noreferrer">Lire l’article</a></div></article>
       <article class="ev2" data-t="veille"><div class="card"><span class="date">7 avril 2026</span><h3>Project Glasswing : l’IA pour détecter des failles</h3><p>Anthropic réserve un modèle d’IA à des partenaires pour trouver et corriger des vulnérabilités dans des logiciels critiques avant que des attaquants n’y accèdent.</p><a class="btn ghost sm" href="https://www.anthropic.com/glasswing" target="_blank" rel="noreferrer">Lire l’article</a></div></article>
@@ -165,13 +167,15 @@
       <article class="ev2" data-t="veille"><div class="card"><span class="date">19 novembre 2026</span><h3>PHP publie de nouveaux correctifs : jusqu’à sept failles critiques</h3><p>Les versions 8.5.13, 8.4.28, 8.3.37 et 8.2.36 corrigent jusqu’à sept failles critiques, dont phpAfterShell (CVE-2026-126714, une faille dans les sessions PHP) et deux variantes de PHP2Shell. Plusieurs de ces failles concernent des cas que le correctif d’octobre ne couvrait pas.</p><a class="btn ghost sm" href="https://www.it-connect.fr/phpaftershell-cve-2026-126714-php-failles-critiques/" target="_blank" rel="noreferrer">Lire l’article</a></div></article>
       <article class="ev2" data-t="veille"><div class="card"><span class="date">31 décembre 2026</span><h3>Fin du support de sécurité de PHP 8.2</h3><p>À cette date, la branche PHP 8.2 ne reçoit plus de correctifs de sécurité. Les projets qui l’utilisent doivent migrer vers une version plus récente.</p><a class="btn ghost sm" href="https://www.cyberattaque.org/php-lance-une-nouvelle-alerte-critique-toutes-les-versions-maintenues-concernees-par-des-failles-de-securite/" target="_blank" rel="noreferrer">Lire l’article</a></div></article>
     </div>
-    <div class="bloc vb" style="margin-top:30px"><h3>Ce que je retiens en tant que développeur</h3>
+    </div>
+<div class="vpanel" data-vp="4" hidden><div class="bloc vb" style="margin-top:30px"><h3>Ce que je retiens en tant que développeur</h3>
       <div class="take">
         <div><b>Relire et tester</b><span>Je relis et je teste le code généré avant de l’utiliser.</span></div>
         <div><b>Vérifier les droits</b><span>Les failles graves touchent souvent les droits d’accès et la logique métier.</span></div>
         <div><b>Mettre à jour vite</b><span>Avec PHP2Shell, des attaques sont apparues une semaine après le correctif.</span></div>
         <div><b>Ne pas exposer de secrets</b><span>Je garde les clés et mots de passe hors des prompts et des dépôts.</span></div>
       </div></div>
+  </div>
   </section>
 
   <section id="contact"><div class="cpanel"><h2>Me contacter</h2>
@@ -217,7 +221,7 @@
     </div></div></section>
 </main>
 <div id="toast" role="status" aria-live="polite"></div>
-<footer>© 2026 Ella Midjiyawa Mohamadou Aboubakar</footer>
+<footer>© 2026 Ella Midjiyawa Mohamadou Aboubakar · <a href="https://github.com/midaboubakar" target="_blank" rel="noopener noreferrer">GitHub</a></footer>
 
 <button type="button" id="top-btn" class="themebtn" aria-label="Retour en haut" hidden>Haut de page</button>
 <dialog id="sdlg" class="wide" aria-label="Tableau de synthèse">
@@ -293,7 +297,7 @@ var P=[
  {t:"Site d’hôtel : Hotel_site",m:"Projet web · React et TypeScript",d:"Site web d’hôtel réalisé avec React et TypeScript, à partir du modèle de projet Vite.",k:["React.js", "TypeScript"],c:["B2.1 Concevoir et développer une solution applicative"],l:"https://github.com/midaboubakar/Hotel_site",cat:"TypeScript"},
  {t:"8 à Table : site de recettes",m:"Projet web · React et React Router",d:"Site de recettes de cuisine réalisé avec React, avec plusieurs pages gérées par React Router.",k:["React.js", "JavaScript"],c:["B2.1 Concevoir et développer une solution applicative"],f:["Navigation entre les pages avec React Router"],l:"https://github.com/midaboubakar/8-table",cat:"JavaScript"},
  {t:"Site e-commerce avec Symfony 6",m:"Projet web · Symfony 6 et PHP",d:"Site e-commerce réalisé avec Symfony 6 à partir d’un tutoriel vidéo. Il gère les produits, les catégories, les comptes utilisateurs et un espace d’administration.",k:["Symfony", "PHP", "Docker"],c:["B2.1 Concevoir et développer une solution applicative", "B2.3 Gérer les données"],f:["Gestion des produits, des catégories et de leurs images", "Inscription, connexion et réinitialisation du mot de passe", "Espace d’administration pour les produits, les catégories et les utilisateurs", "Commandes, détails de commande et codes promo (entités Doctrine)", "Base de données gérée avec Doctrine et des migrations"],l:"https://github.com/midaboubakar/FREEZE/blob/main/e-commerce-Symfony-6-main.zip",cat:"PHP"},
- {t:"Gestion de clients avec Django",m:"Projet web · Django et Python",d:"Application de gestion de clients : créer, consulter, modifier et supprimer une fiche client (CRUD), avec Django.",k:["Python", "Django"],c:["B2.1 Concevoir et développer une solution applicative", "B2.3 Gérer les données"],f:["Opérations CRUD sur les fiches clients", "Interface web et base de données gérées par Django"],l:"",cat:"Python"}
+ {t:"Gestion de clients avec Django",m:"Projet web · Django et Python",d:"Application de gestion de clients : créer, consulter, modifier et supprimer une fiche client (CRUD), avec Django.",k:["Python", "Django"],c:["B2.1 Concevoir et développer une solution applicative", "B2.3 Gérer les données"],f:["Opérations CRUD sur les fiches clients", "Interface web et base de données gérées par Django"],l:"",cat:"Python"},
 ];
 var g=document.getElementById("projets-grid");
 var GH=(document.querySelector(".hero .gi")||{outerHTML:""}).outerHTML;
@@ -815,6 +819,28 @@ document.querySelectorAll(".shot[data-shot]").forEach(function(f){
  var head=document.createElement("div");head.className="abhead";
  var im=document.createElement("img");im.className="abphoto";im.alt="";im.src=ph.getAttribute("src");
  head.appendChild(im);head.appendChild(lead);box.insertBefore(head,box.firstChild);
+})();
+</script>
+<script>
+/* Accueil, veille en onglets, description sur les cartes de projet */
+(function(){
+ /* veille : onglets */
+ var b=document.querySelectorAll(".vtabs button");
+ b.forEach(function(x){x.addEventListener("click",function(){
+  b.forEach(function(y){y.setAttribute("aria-selected",y===x);});
+  document.querySelectorAll(".vpanel").forEach(function(p){p.hidden=p.dataset.vp!==x.dataset.vt;});
+ });});
+ /* projets : description courte sur la face avant */
+ var g=document.getElementById("projets-grid");
+ if(g&&typeof P!=="undefined"){
+  [].forEach.call(g.querySelectorAll(".fc"),function(c,i){
+   var f=c.querySelector(".ff.front"),h=f&&f.querySelector(".ftit");
+   if(!h||f.querySelector(".fdesc")||!P[i])return;
+   var d=P[i].d||"";if(d.length>135)d=d.slice(0,132).replace(/\s+\S*$/,"")+"…";
+   var p=document.createElement("p");p.className="fdesc";p.textContent=d;
+   h.insertAdjacentElement("afterend",p);
+  });
+ }
 })();
 </script>
 </body>

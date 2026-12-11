@@ -881,3 +881,23 @@ html,body{overflow-x:clip}
 #profil .steps li b{display:block;font-size:.72rem;letter-spacing:.07em;color:var(--accent);margin-bottom:6px}
 @media (max-width:900px){#profil .steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:560px){#profil .abhead{grid-template-columns:1fr;justify-items:center;text-align:center}#profil .steps{grid-template-columns:minmax(0,1fr)}}
+/* ===== Améliorations (accueil, projets, contact, mode clair) ===== */
+.fdesc{margin:8px 0 0;font-size:.84rem;line-height:1.42;color:rgba(255,255,255,.93);text-align:center;padding:0 10px;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.front .fq{display:none!important}
+.front .ftit{font-size:1.25rem}
+/* contact : formulaire d'abord, coordonnées sur une ligne, carte en dernier */
+.crow{display:contents}
+.cwrap>*{width:100%;max-width:880px}
+.cwrap .ctitle{order:0}
+.cwrap #cform{order:1}
+.cwrap .ctiles{order:2;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.cwrap .gps{order:3}
+@media (max-width:860px){.cwrap .ctiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:420px){.cwrap .ctiles{grid-template-columns:minmax(0,1fr)}}
+/* mode clair : cartes plus marquées */
+:root[data-theme="light"] .bloc,:root[data-theme="light"] .ctile,:root[data-theme="light"] .ev2 .card,:root[data-theme="light"] .vc,:root[data-theme="light"] .pc,:root[data-theme="light"] .cpanel,:root[data-theme="light"] .defn,:root[data-theme="light"] #profil .pres,:root[data-theme="light"] .shot{background:#f6f7ff;border-color:#b5bce6;box-shadow:0 8px 22px rgba(40,46,110,.12)}
+:root[data-theme="light"] .idt li,:root[data-theme="light"] .steps li,:root[data-theme="light"] .take div,:root[data-theme="light"] .cycle li{background:#e6e9fc}
+:root[data-theme="light"] .btn.ghost{border-color:#6f68e0;color:#3b3599}
+:root[data-theme="light"] .tabs button,:root[data-theme="light"] .seg{background:#f6f7ff;border-color:#b5bce6}
+:root[data-theme="light"] .vtabs button[aria-selected="true"]{background:#4338ca;color:#fff;border-color:#4338ca}
+.vtabs{margin-bottom:18px}
