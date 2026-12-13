@@ -886,14 +886,14 @@ html,body{overflow-x:clip}
 .front .fq{display:none!important}
 .front .ftit{font-size:1.25rem}
 /* contact : formulaire d'abord, coordonnées sur une ligne, carte en dernier */
-
-
-
-
-
-
-
-
+.crow{display:contents}
+.cwrap>*{width:100%;max-width:880px}
+.cwrap .ctitle{order:0}
+.cwrap #cform{order:1}
+.cwrap .ctiles{order:2;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.cwrap .gps{order:3}
+@media (max-width:860px){.cwrap .ctiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:420px){.cwrap .ctiles{grid-template-columns:minmax(0,1fr)}}
 /* mode clair : cartes plus marquées */
 :root[data-theme="light"] .bloc,:root[data-theme="light"] .ctile,:root[data-theme="light"] .ev2 .card,:root[data-theme="light"] .vc,:root[data-theme="light"] .pc,:root[data-theme="light"] .cpanel,:root[data-theme="light"] .defn,:root[data-theme="light"] #profil .pres,:root[data-theme="light"] .shot{background:#f6f7ff;border-color:#b5bce6;box-shadow:0 8px 22px rgba(40,46,110,.12)}
 :root[data-theme="light"] .idt li,:root[data-theme="light"] .steps li,:root[data-theme="light"] .take div,:root[data-theme="light"] .cycle li{background:#e6e9fc}
@@ -918,84 +918,3 @@ footer{max-width:1080px;margin-left:auto!important;margin-right:auto!important;p
 .front .fh{margin-top:8px}
 .back .techs{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px;align-content:flex-start}
 .fc .ff.back{border-color:var(--sc,var(--accent))}
-/* ===== Ajustements UX/UI ===== */
-/* 1. boutons secondaires : contour seul, bouton principal plein */
-.btn.ghost{background:transparent!important;color:var(--accent)!important;border:1px solid var(--accent)!important;box-shadow:none}
-.btn.ghost:hover{background:var(--soft)!important}
-:root[data-theme="light"] .btn.ghost{color:#3b3599!important;border-color:#6f68e0!important}
-/* 2. titres centrés partout, menu allégé */
-h2,h2.l{text-align:center!important}
-h2::after,h2.l::after{margin:10px auto 0!important}
-.dd{display:none!important}
-/* 3. carrousels : cartes latérales lisibles, indice visuel, focus clavier */
-.car .ring .fc{opacity:.72}
-.car .ring .fc.act{opacity:1}
-.car:focus-visible{outline:2px solid var(--accent);outline-offset:8px;border-radius:14px}
-.car-hint{position:absolute;left:50%;bottom:-4px;transform:translateX(-50%);width:34px;height:34px;display:grid;place-items:center;border-radius:50%;background:var(--soft);color:var(--accent);pointer-events:none;animation:hintswing 2.4s ease-in-out infinite;transition:opacity .4s}
-.car-hint svg{width:18px;height:18px}
-.car-hint.gone{opacity:0}
-@keyframes hintswing{0%,100%{transform:translateX(-50%) rotate(0)}50%{transform:translateX(-50%) rotate(180deg)}}
-.car{position:relative;padding-bottom:12px}
-/* 4. contact : l'email est l'action principale, la carte passe au second plan (mise en page inchangée) */
-.ctile .chip[href^="mailto"]{background:var(--accent);color:var(--onaccent);border-color:var(--accent);text-decoration:none;padding:7px 16px;border-radius:999px}
-.gps .mapbox{height:210px}
-/* pied de page : liens utiles */
-footer .flinks{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 18px;margin-top:10px}
-footer .flinks a{color:var(--muted);text-decoration:none}
-footer .flinks a:hover{color:var(--accent)}
-/* 5. cibles tactiles au moins 44 px sur téléphone */
-@media (max-width:700px){
- .copy,.chip,.att,.btn.sm,.tbtn,.cvx,.seg button,.ctile .ta a,.ctile .ta button{min-height:44px;min-width:44px;display:inline-flex;align-items:center;justify-content:center}
- .copy,.chip,.att,.btn.sm{padding-left:14px;padding-right:14px}
-}
-.pcact .btn.sm{min-height:44px!important;padding:10px 18px!important;display:inline-flex;align-items:center}
-/* Page de projet */
-#pdetail{padding:40px 0 16px}
-.pdetail h2{font-size:clamp(1.8rem,4vw,2.4rem);margin:8px 0 6px}
-.pdetail h3{margin:30px 0 10px}
-.pback{display:inline-block;color:var(--accent);text-decoration:none;font-weight:600;padding:6px 0;margin-bottom:6px}
-.pback:hover{text-decoration:underline}
-.pdesc{font-size:1.05rem;line-height:1.6;margin:14px 0}
-.pgal{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px;margin-top:6px}
-.pgal figure{margin:0;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:10px}
-.pgal img{display:block;width:100%;height:auto;border-radius:10px}
-.pgal figcaption{font-size:.9rem;color:var(--muted);margin-top:8px}
-.pact{margin-top:26px}
-#pdetail .meta,#pdetail h2,#pdetail h3{text-align:left!important}
-#pdetail h2::after{margin:10px 0 0!important}
-/* À propos : même structure que la référence (intro, chiffres, parcours, expériences, compétences par catégorie, langues, actions) */
-.abintro{font-size:1.2rem;line-height:1.6;max-width:62ch;margin:6px 0 22px}
-.abstats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:0 0 30px}
-.abstats>div{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px;text-align:center}
-.abstats b{display:block;font:700 2.2rem/1 var(--fh);color:var(--accent)}
-.abstats span{font-size:.9rem;color:var(--muted)}
-.abh{font:700 1.25rem var(--fh);margin:34px 0 14px;text-align:left}
-.abtl{list-style:none;padding:0;margin:0;display:grid;gap:12px}
-.abtl li{display:flex;gap:14px;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
-.abtl i{font-style:normal;font-size:1.5rem}
-.abtl b{display:block}
-.abtl span{font-size:.92rem;color:var(--muted)}
-.abexp{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
-.abexp article{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px}
-.abexp article>b{display:block;font-size:1.05rem}
-.abexp article>span{display:block;font-size:.9rem;color:var(--muted);margin:2px 0 8px}
-.abexp ul{margin:0;padding-left:18px;font-size:.95rem;line-height:1.5}
-.abgroups{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
-.abgroups>div{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px}
-.abgroups h4{margin:0 0 10px;font:700 .95rem var(--fh);color:var(--accent);text-align:left}
-.abl{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:12px}
-.abl li{background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:8px 16px}
-.abcta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
-@media (max-width:700px){.abstats{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.abstats b{font-size:1.7rem}}
-/* Contact : GitHub et Gmail en haut, téléphone et WhatsApp dessous */
-.crow{display:block!important;width:100%}
-.accounts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-bottom:12px}
-.acc{display:flex;flex-direction:column;gap:4px;padding:18px;background:var(--surface);border:1px solid var(--line);border-radius:18px;transition:transform .25s,border-color .25s,box-shadow .25s}
-.acc:hover{transform:translateY(-4px);border-color:var(--accent);box-shadow:0 12px 28px rgba(99,102,241,.2)}
-.acc .ic{margin:0 0 8px}
-.acc b{font:700 .74rem var(--fh);color:var(--muted);text-transform:uppercase;letter-spacing:.07em}
-.acc>span{font-weight:600;font-size:1rem;overflow-wrap:anywhere}
-.acc .ta{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:10px}
-.crow .ctiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-@media (max-width:600px){.accounts,.crow .ctiles{grid-template-columns:minmax(0,1fr)}}
-.cnilacts{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}

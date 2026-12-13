@@ -20,8 +20,8 @@
 <header class="nav">
   <a class="mono" href="#accueil" aria-label="Accueil – Ella Midjiyawa Mohamadou Aboubakar">EM</a>
   <button type="button" id="menu-btn" class="menubtn" aria-expanded="false" aria-controls="menu-nav" aria-label="Ouvrir le menu"><span></span><span></span><span></span></button>
-  <nav id="menu-nav" aria-label="Navigation principale"><a href="#profil">À propos de moi</a><a href="#parcours">Parcours</a><a href="#competences">Compétences</a><a href="#projets">Projets</a><a href="#veille">Veille</a>
-    
+  <nav id="menu-nav" aria-label="Navigation principale"><a href="#profil">À propos de moi</a><a href="#bts-sio">BTS SIO</a><a href="#parcours">Parcours</a><a href="#competences">Compétences</a><a href="#projets">Projets</a><a href="#veille">Veille</a>
+    <div class="dd"><button type="button" class="ddbtn" aria-haspopup="true" aria-expanded="false">Documents</button><div class="ddm"><a href="#cv">Mon CV</a><a href="#synthese">Tableau de synthèse</a><a href="#parcours" data-pane="cert">Certifications</a></div></div>
     <a href="#contact">Contact</a>
   </nav>
   <button id="theme" class="iconbtn" type="button" aria-label="Changer de thème"></button>
@@ -33,7 +33,7 @@
       <h1>Ella Midjiyawa <span class="ac">Mohamadou Aboubakar</span></h1>
       <p class="titre">Étudiant en BTS SIO option SLAM</p>
       <div class="defn"><p><b>BTS SIO</b> : Services Informatiques aux Organisations.</p><p><b>Option SLAM</b> : Solutions logicielles et applications métiers : la spécialité centrée sur la conception, le développement et la maintenance d’applications.</p></div>
-      <a class="btn" href="#projets">Voir mes projets</a><a class="btn ghost" href="#contact">Me contacter</a>
+      <a class="btn" href="#projets">Voir mes projets</a><a class="btn ghost" href="#cv">Mon CV</a>
       
     </div>
     <div class="him"><div class="circle"><img class="photo" alt="Portrait d’Ella Midjiyawa Mohamadou Aboubakar" src="assets/photo.jpg"></div>
@@ -46,21 +46,26 @@
     }</pre></div>
   </div>
 
-  
+  <div class="marquee" aria-hidden="true"><div class="mq" id="mq"></div></div>
 
-  <div id="profil" class="about">
-      <h2 class="l">À propos de moi</h2>
-      <div class="pres">
-        <div>
-          <p class="lead">Étudiant <b>BTS SIO option SLAM</b>, passionné par le développement web. Je crée des applications qui allient technique et attention à l’utilisateur.</p>
-          
-          <p>Pendant mon stage chez NGSTECH, j’ai développé et maintenu des sites clients en React.js. Chez Ecom Standard Company, j’ai optimisé un site e-commerce WordPress.</p>
-          <p>J’ai aussi mené des projets en Java, PHP, Python et Power BI. J’aime apprendre sur des projets concrets et j’écris du code propre et sûr.</p>
-          
-          <a class="btn" href="#cv">Mon CV</a> <a class="btn ghost" href="#parcours">Voir mon parcours</a>
-        </div>
+  <div id="profil" class="about"><h2 class="l">À propos de moi</h2>
+    <div class="pres">
+      <div>
+        <p class="lead">Je m’appelle Ella Midjiyawa Mohamadou Aboubakar, étudiant en BTS SIO option SLAM à H3 Hitema (Paris 15e).</p>
+        <ul class="tags idt"><li><b>Nom</b>Ella Midjiyawa</li><li><b>Prénom</b>Mohamadou Aboubakar</li><li><b>Formation</b>BTS SIO option SLAM</li><li><b>École</b>H3 Hitema, Paris 15e</li></ul>
+        <p>J’ai développé et maintenu des sites clients (stage chez NGSTECH, en React.js), optimisé un site e-commerce WordPress (stage chez Ecom Standard Company) et mené des projets en Java, PHP, Python et Power BI.</p>
+        <p>J’aime apprendre sur des projets concrets. Je cherche à écrire du code propre et sûr, ce qui explique ma veille sur l’IA dans le développement web.</p>
+        <ul class="tags hl"><li>Développement web</li><li>Java</li><li>PHP / Symfony</li><li>Python et data</li><li>Sécurité web</li></ul>
+        <a class="btn" href="#cv">Mon CV</a> <a class="btn ghost" href="#parcours">Voir mon parcours</a>
       </div>
+      <ol class="steps" aria-label="Mon chemin">
+        <li><b>DÉC. 2022</b>Stage : WordPress chez Ecom Standard Company</li>
+        <li><b>FÉVR. 2024</b>Projet Java : jeu Pokémon en console à l’ESTIAM</li>
+        <li><b>MAI 2025</b>Stage chez NGSTECH : développement front-end en React.js</li>
+        <li><b>SEPT. 2026</b>BTS SIO option SLAM à H3 Hitema</li>
+      </ol>
     </div>
+  </div>
   </section>
 
   <section id="bts-sio"><h2>Qu’est-ce que le BTS SIO ?</h2>
@@ -92,7 +97,6 @@
     <div class="tl" id="tl-cert" hidden>
       <article class="ev2" data-t="cert"><div class="card"><div class="techs" data-chip="MySQL"></div><h3>MySQL</h3><p class="meta">OpenClassrooms</p><a class="btn ghost sm cert" data-cert="mysql" href="#">Voir la formation</a></div></article>
       <article class="ev2" data-t="cert"><div class="card"><div class="techs" data-chip="Linux"></div><h3>Ligne de commande Linux</h3><p class="meta">OpenClassrooms</p><a class="btn ghost sm cert" data-cert="linux" href="#">Voir la certification</a></div></article>
-      <article class="ev2" data-t="cert"><div class="card"><h3>Module 1 : Le RGPD et ses notions clés</h3><p class="meta">CNIL · L’Atelier RGPD · 13 décembre 2026</p><p>Score obtenu à l’évaluation : 81 %</p><div class="cnilacts"><a class="btn ghost sm" data-pdf="cnil" href="assets/certifications/cnil-rgpd.pdf" target="_blank" rel="noopener noreferrer">Voir l’attestation</a><a class="btn ghost sm" data-pdf="cnil" href="assets/certifications/cnil-rgpd.pdf" download="Attestation_CNIL_RGPD.pdf">Télécharger</a></div></div></article>
       </div>
   </section>
 
@@ -178,13 +182,23 @@
     <div class="cwrap">
       <div class="cinfo"><p class="ctitle">Écrivez-moi pour une question ou un projet.</p></div>
       <div class="crow">
-        <div class="accounts">
-          <div class="acc"><div class="ic"><svg class="gi" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></div><b>GitHub</b><span>github.com/midaboubakar</span><div class="ta"><a class="chip" href="https://github.com/midaboubakar" target="_blank" rel="noopener noreferrer">Voir le profil</a></div></div>
-          <div class="acc"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></div><b>Gmail</b><span>midaboubakar@gmail.com</span><div class="ta"><a class="chip" href="mailto:midaboubakar@gmail.com">Écrire</a><button type="button" class="chip" data-copy="midaboubakar@gmail.com">Copier</button></div></div>
+        <div class="gps">
+          <div class="gh"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Où me trouver</div>
+          <div class="mapbox" id="mapbox"><svg viewBox="0 0 600 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <rect width="600" height="300" style="fill:var(--soft)"/>
+          <g style="stroke:var(--line);fill:none" stroke-width="2"><path d="M0 60H600M0 130H600M0 200H600M0 262H600M70 0V300M170 0V300M290 0V300M410 0V300M520 0V300M0 100L600 40"/></g>
+          <path d="M0 240C120 200 200 280 320 230S520 160 600 190" fill="none" stroke="#38bdf8" stroke-width="14" opacity=".35"/>
+          <circle cx="300" cy="140" r="30" style="fill:var(--accent)" opacity=".2"><animate attributeName="r" values="16;48;16" dur="2.8s" repeatCount="indefinite"/></circle>
+          <path d="M300 170c-14-18-24-28-24-42a24 24 0 1 1 48 0c0 14-10 24-24 42z" style="fill:var(--accent)"/><circle cx="300" cy="128" r="9" fill="#fff"/>
+          <text x="300" y="204" text-anchor="middle" font-family="Outfit,sans-serif" font-weight="700" font-size="22" style="fill:var(--text)">Évry Val de Seine</text>
+        </svg></div>
+          <div class="mapact"><span class="meta">Évry Val de Seine</span><a class="btn sm" href="https://www.google.com/maps/search/?api=1&query=%C3%89vry+Val+de+Seine" target="_blank" rel="noreferrer">Itinéraire</a></div>
         </div>
         <div class="ctiles">
           <div class="ctile"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></div><b>Téléphone</b><span>06 27 17 63 03</span><div class="ta"><a class="chip" href="tel:0627176303">Appeler</a><button type="button" class="chip" data-copy="06 27 17 63 03">Copier</button></div></div>
-          <div class="ctile"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.7 7L4 20l1.1-4.9A8 8 0 1 1 21 12z"/></svg></div><b>WhatsApp</b><span>Message direct</span><div class="ta"><a class="chip" href="https://wa.me/33627176303" target="_blank" rel="noopener noreferrer">Écrire</a></div></div>
+          <div class="ctile"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.7 7L4 20l1.1-4.9A8 8 0 1 1 21 12z"/></svg></div><b>WhatsApp</b><span>Message direct</span><div class="ta"><a class="chip" href="https://wa.me/33627176303" target="_blank" rel="noreferrer">Écrire</a></div></div>
+          <div class="ctile"><div class="ic"><svg class="gi" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></div><b>GitHub</b><span>midaboubakar</span><div class="ta"><a class="chip" href="https://github.com/midaboubakar" target="_blank" rel="noreferrer">Voir le profil</a></div></div>
+          <div class="ctile"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></div><b>Email</b><span>midaboubakar@gmail.com</span><div class="ta"><a class="chip" href="mailto:midaboubakar@gmail.com">Écrire</a><button type="button" class="chip" data-copy="midaboubakar@gmail.com">Copier</button></div></div>
         </div>
       </div>
       <form class="bloc" id="cform" novalidate>
@@ -207,7 +221,7 @@
     </div></div></section>
 </main>
 <div id="toast" role="status" aria-live="polite"></div>
-<footer>© 2026 Ella Midjiyawa Mohamadou Aboubakar · <nav class="flinks" aria-label="Liens utiles"><a href="#cv">Mon CV</a><a href="#synthese">Tableau de synthèse</a><a href="#bts-sio">BTS SIO</a><a href="https://github.com/midaboubakar" target="_blank" rel="noopener noreferrer">GitHub</a></nav></footer>
+<footer>© 2026 Ella Midjiyawa Mohamadou Aboubakar · <a href="https://github.com/midaboubakar" target="_blank" rel="noopener noreferrer">GitHub</a></footer>
 
 <button type="button" id="top-btn" class="themebtn" aria-label="Retour en haut" hidden>Haut de page</button>
 <dialog id="sdlg" class="wide" aria-label="Tableau de synthèse">
@@ -279,6 +293,10 @@ var P=[
  {t:"API de gestion de championnat",m:"Projet API · Node.js et MongoDB",d:"API complète pour gérer des championnats de football : authentification sécurisée par JWT et opérations CRUD sur les utilisateurs, pays, championnats, équipes, journées et résultats de matchs. Les routes sont testées avec Postman.",k:["Node.js","Express.js","MongoDB","JWT","Postman"],c:["B2.1 Concevoir et développer une solution applicative","B2.3 Gérer les données","B3.5 Assurer la cybersécurité d’une solution applicative et de son développement"],l:"https://github.com/EmileSch19/gestion-championnat-api",cat:"JavaScript",f:["Authentification et droits d’accès par JWT","CRUD sur les utilisateurs, pays, championnats, équipes, journées et matchs","Données stockées dans MongoDB","Routes testées avec Postman"]},
  {t:"Gestion de championnat (React)",m:"Projet React · maquette et application",d:"Application web de gestion de championnats développée avec React. La maquette prévoit six pages : Accueil, Équipes, Championnats, Résultats des matchs, Classement et Connexion.",k:["React.js","JavaScript"],c:["B2.1 Concevoir et développer une solution applicative"],maq:true,l:"",cat:"JavaScript",f:["Maquette de 6 pages : Accueil, Équipes, Championnats, Résultats des matchs, Classement, Connexion","Cartes d’équipes : logo, stade et date de création","Résultats : équipes, score et journée"]},
  {t:"Jeu Pokémon en Java",m:"ESTIAM, Lyon · jeu en console, 2024",d:"Jeu de combat Pokémon en Java, en console, pour deux joueurs : chacun donne son nom et son argent, achète des Pokémon, choisit leurs attaques, puis ils s’affrontent en 3 manches. Le code est organisé en classes (Pokemon, Attaque, Joueur, Jeu).",k:["Java","POO"],c:["B2.1 Concevoir et développer une solution applicative","B2.3 Gérer les données"],l:"https://github.com/EmileSch19/Pokemon/tree/main/src/fr/estiam/jeupokemon",cat:"Java",f:["Deux joueurs, avec leur nom et leur argent","Achat de Pokémon et choix des attaques","Combat en 3 manches","Code orienté objet : Pokemon, Attaque, Joueur, Jeu"]},
+ {t:"Site d’agence de voyage : BitamAge",m:"Projet web · React et TypeScript",d:"Site d’une agence de voyage au Gabon. La page d’accueil présente les services (transport, hébergement, visites guidées, forfaits personnalisés) et les destinations, avec leur prix, leur durée et leur note. Des boutons invitent à réserver.",k:["React.js", "TypeScript", "Tailwind CSS"],c:["B2.1 Concevoir et développer une solution applicative"],f:["Présentation des services de voyage", "Destinations avec prix, durée et note", "Boutons de réservation"],l:"https://github.com/midaboubakar/BitamAge",cat:"TypeScript",img:"assets/projets/bitamage.jpg"},
+ {t:"Site d’hôtel : Bene Hotel",m:"Projet web · React et TypeScript",d:"Site d’hôtel (Bene Hotel). La page d’accueil propose une réservation, la présentation des chambres avec le prix par nuit, les installations (salle de sport, yoga, tennis, basket), le restaurant, des avis clients et un pied de page avec les coordonnées.",k:["React.js", "TypeScript"],c:["B2.1 Concevoir et développer une solution applicative"],f:["Chambres avec prix par nuit", "Installations : salle de sport, yoga, tennis, basket", "Restaurant et avis clients", "Mode clair et mode sombre"],l:"https://github.com/midaboubakar/Hotel_site",cat:"TypeScript",img:"assets/projets/bene-hotel.jpg"},
+ {t:"Site de recettes : 8 à Table !",m:"Projet web · React et React Router",d:"Site de recettes de cuisine avec 8 recettes simples, prêtes en 15 minutes au plus. On filtre les recettes par type (sucré ou salé) et par difficulté, on peut les trier par nom, et chaque recette a sa fiche avec les ingrédients, la préparation et une astuce.",k:["React.js", "JavaScript"],c:["B2.1 Concevoir et développer une solution applicative"],f:["Filtres par type (sucré, salé) et par difficulté", "Tri des recettes par nom", "Fiche détaillée : ingrédients, préparation et astuce", "Navigation entre l’accueil, les fiches et la page À propos"],l:"https://github.com/midaboubakar/8-table",cat:"JavaScript",img:"assets/projets/8-a-table.jpg"},
+ {t:"Site e-commerce avec Symfony 6",m:"Projet web · Symfony 6 et PHP",d:"Site e-commerce réalisé avec Symfony 6 à partir d’un tutoriel vidéo. Il gère les produits, les catégories, les comptes utilisateurs et un espace d’administration.",k:["Symfony", "PHP", "Docker"],c:["B2.1 Concevoir et développer une solution applicative", "B2.3 Gérer les données"],f:["Gestion des produits, des catégories et de leurs images", "Inscription, connexion et réinitialisation du mot de passe", "Espace d’administration pour les produits, les catégories et les utilisateurs", "Commandes, détails de commande et codes promo (entités Doctrine)", "Base de données gérée avec Doctrine et des migrations"],l:"https://github.com/midaboubakar/FREEZE/blob/main/e-commerce-Symfony-6-main.zip",cat:"PHP"},
  {t:"Gestion de clients avec Django",m:"Projet web · Django et Python",d:"Application de gestion de clients : créer, consulter, modifier et supprimer une fiche client (CRUD), avec Django.",k:["Python", "Django"],c:["B2.1 Concevoir et développer une solution applicative", "B2.3 Gérer les données"],f:["Opérations CRUD sur les fiches clients", "Interface web et base de données gérées par Django"],l:"",cat:"Python"},
 ];
 var g=document.getElementById("projets-grid");
@@ -408,7 +426,7 @@ tb.onclick=function(){window.scrollTo({top:0});};
 
 (function(){
  var all=["Java","JavaScript","React.js","PHP","Symfony","HTML / CSS","WordPress","MySQL","Python","pandas","Git","Docker","Linux","Power BI","Qlik","Excel","Jupyter Notebook","Node.js","Express.js","JWT","MongoDB","Postman"],h=chips(all);
- var _mq=document.getElementById("mq");if(_mq)_mq.innerHTML=h+h;
+ document.getElementById("mq").innerHTML=h+h;
  var w=["développement web","applications Java","analyse de données","sites WordPress"],tw=document.getElementById("tw");
  if(tw&&!window.matchMedia("(prefers-reduced-motion: reduce)").matches){
   var i=0,j=w[0].length,del=false;
@@ -482,8 +500,8 @@ TD["Node.js"]={c:"Ryan Dahl, en 2009, à partir du moteur V8 de Google Chrome.",
 TD["Express.js"]={c:"TJ Holowaychuk, en 2010.",u:"Framework minimaliste pour Node.js : il sert à définir les routes d’une application web ou d’une API.",m:"Utilisé pour l’API de gestion de championnat."};
 TD["MongoDB"]={c:"La société 10gen (devenue MongoDB Inc.), première version en 2009.",u:"Base de données NoSQL orientée documents : les données sont stockées au format JSON plutôt que dans des tables.",m:"Utilisée pour l’API de gestion de championnat."};
 TD["JWT"]={c:"Standard de l’IETF (RFC 7519), publié en 2015.",u:"JSON Web Token : un jeton signé qui prouve l’identité d’un utilisateur, utilisé pour sécuriser l’accès aux routes d’une API.",m:"Utilisé pour l’authentification de l’API de gestion de championnat."};
-TD["TypeScript"]={c:"Microsoft, en 2012. Surcouche de JavaScript qui ajoute les types statiques.",u:"Langage qui ajoute les types à JavaScript pour repérer les erreurs avant l’exécution du code."};
-TD["Tailwind CSS"]={c:"Adam Wathan et Steve Schoger, en 2017.",u:"Framework CSS qui fournit des classes utilitaires pour construire rapidement une mise en page."};
+TD["TypeScript"]={c:"Microsoft, en 2012. Surcouche de JavaScript qui ajoute les types statiques.",u:"Langage qui ajoute les types à JavaScript pour repérer les erreurs avant l’exécution du code.",m:"Utilisé pour le site d’agence de voyage BitamAge."};
+TD["Tailwind CSS"]={c:"Adam Wathan et Steve Schoger, en 2017.",u:"Framework CSS qui fournit des classes utilitaires pour construire rapidement une mise en page.",m:"Utilisé pour le site d’agence de voyage BitamAge."};
 TD["Django"]={c:"Adrian Holovaty et Simon Willison, à partir de 2003 dans un journal de Lawrence (Kansas), publié en open source en 2005.",u:"Framework web Python qui fournit la gestion des modèles, des formulaires, de l’administration et de la sécurité.",m:"Utilisé pour le site de gestion de clients (CRUD)."};
 TD["Postman"]={c:"Abhinav Asthana, en 2012 ; développé ensuite par la société Postman.",u:"Outil pour envoyer des requêtes HTTP, tester, documenter et automatiser les tests d’une API.",m:"Utilisé pour tester mon API Node.js."};
 (function(){
@@ -574,7 +592,7 @@ document.querySelectorAll(".shot[data-shot]").forEach(function(f){
 
 /* Menu Documents */
 (function(){
- var d=document.querySelector(".dd");if(!d)return;var b=d.querySelector(".ddbtn");
+ var d=document.querySelector(".dd"),b=d.querySelector(".ddbtn");
  function set(v){d.classList.toggle("open",v);b.setAttribute("aria-expanded",v);}
  b.addEventListener("click",function(e){e.stopPropagation();set(!d.classList.contains("open"));});
  document.addEventListener("click",function(){set(false);});
@@ -793,7 +811,16 @@ document.querySelectorAll(".shot[data-shot]").forEach(function(f){
  }
 })();
 </script>
-
+<script>
+/* À propos : la photo du haut de page est reprise à côté de la présentation */
+(function(){
+ var box=document.querySelector("#profil .pres > div:first-child"),lead=box&&box.querySelector(".lead"),ph=document.querySelector(".hero .photo");
+ if(!box||!lead||!ph||box.querySelector(".abhead"))return;
+ var head=document.createElement("div");head.className="abhead";
+ var im=document.createElement("img");im.className="abphoto";im.alt="";im.src=ph.getAttribute("src");
+ head.appendChild(im);head.appendChild(lead);box.insertBefore(head,box.firstChild);
+})();
+</script>
 <script>
 /* Accueil, veille en onglets, description sur les cartes de projet */
 (function(){
@@ -876,81 +903,5 @@ document.querySelectorAll(".shot[data-shot]").forEach(function(f){
  }).observe(ring,{subtree:true,attributes:true,attributeFilter:["class"]});
 })();
 </script>
-<script>
-/* Ajustements UX : indice visuel sur les carrousels, accessibilité clavier */
-(function(){
- var ICON='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h13l-3-3M20 17H7l3 3"/></svg>';
- [].forEach.call(document.querySelectorAll("#projets .car,#competences .car"),function(c){
-  c.tabIndex=0;c.setAttribute("role","region");
-  c.setAttribute("aria-label",c.closest("#projets")?"Carrousel des réalisations (flèches du clavier pour naviguer)":"Carrousel des compétences (flèches du clavier pour naviguer)");
-  var h=document.createElement("span");h.className="car-hint";h.setAttribute("aria-hidden","true");h.innerHTML=ICON;
-  c.appendChild(h);
-  var rs=c.querySelector(".ring-scene");
-  if(rs)rs.addEventListener("pointerdown",function(){h.classList.add("gone");},{once:true});
- });
-})();
-</script>
-<script>
-/* Page dédiée à chaque projet : description, points clés, technologies, captures */
-(function(){
- var main=document.querySelector("main");
- if(!main||typeof P==="undefined")return;
- var SL={"API de gestion de championnat":"api","Gestion de championnat (React)":"react","Jeu Pokémon en Java":"pokemon","Gestion de clients avec Django":"django"};
- var det=document.createElement("section");det.id="pdetail";det.hidden=true;det.className="pdetail";
- main.appendChild(det);
- function slugOf(p){return SL[p.t]||"";}
- function find(slug){for(var i=0;i<P.length;i++){if(slugOf(P[i])===slug)return i;}return -1;}
- function render(i){
-  var p=P[i],gal=[];
-  if(p.shots&&p.shots.length)gal=p.shots;
-  else if(p.maq&&typeof MAQ!=="undefined")gal=MAQ.map(function(m){return {src:m[1],cap:m[0]};});
-  det.innerHTML='<a class="pback" href="#projets">← Retour aux réalisations</a>'
-   +'<h2 class="l">'+p.t+'</h2><p class="meta">'+p.m+'</p>'
-   +'<p class="pdesc">'+p.d+'</p>'
-   +(p.f&&p.f.length?'<h3>Points clés</h3><ul class="liste">'+p.f.map(function(x){return '<li>'+x+'</li>';}).join('')+'</ul>':'')
-   +(p.c&&p.c.length?'<h3>Compétences du référentiel</h3><ul class="tags">'+p.c.map(function(x){return '<li>'+x+'</li>';}).join('')+'</ul>':'')
-   +'<h3>Technologies</h3><div class="techs">'+chips(p.k)+'</div>'
-   +(gal.length?'<h3>Captures d’écran</h3><div class="pgal">'+gal.map(function(s){return '<figure><img src="'+s.src+'" alt="'+(s.cap||p.t)+'" loading="lazy"><figcaption>'+(s.cap||'')+'</figcaption></figure>';}).join('')+'</div>':'')
-   +(p.l?'<p class="pact"><a class="btn sm" href="'+p.l+'" target="_blank" rel="noopener noreferrer">Voir le code sur GitHub</a></p>':'');
- }
- function route(){
-  var h=location.hash.slice(1);
-  var m=/^projet-(.+)$/.exec(h);
-  var i=m?find(m[1]):-1;
-  var secs=main.querySelectorAll(":scope > section");
-  if(i>=0){
-   secs.forEach(function(s){s.hidden=(s!==det);});
-   render(i);window.scrollTo(0,0);
-  }else{
-   secs.forEach(function(s){s.hidden=(s===det);});
-   if(h){var el=document.getElementById(h);if(el)setTimeout(function(){window.scrollTo({top:el.getBoundingClientRect().top+scrollY-70,behavior:"auto"});},0);}
-  }
- }
- /* boutons « Fiche technique », « Maquette » : ouvrent la page du projet */
- document.addEventListener("click",function(e){
-  var t=e.target;if(!t||!t.closest)return;
-  var b=t.closest("[data-fiche],[data-lf]");
-  if(b){
-   var p=P[+(b.dataset.fiche||b.dataset.lf)];var s=p&&slugOf(p);
-   if(s){e.preventDefault();e.stopPropagation();location.hash="projet-"+s;}
-   return;
-  }
-  var a=t.closest('a[href^="#"]');if(!a)return;
-  var id=a.getAttribute("href").slice(1);
-  if(!id||id==="cv"||id==="synthese"||id.indexOf("projet-")===0)return;
-  if(!det.hidden){e.preventDefault();e.stopPropagation();location.hash=id;}
- },true);
- addEventListener("hashchange",route);
- route();
-})();
-</script>
-<script>
-/* Lien « Voir mes certifications » : ouvre l'onglet Certifications de la section Parcours */
-document.addEventListener("click",function(e){
- var a=e.target.closest&&e.target.closest('[data-tab="cert"]');if(!a)return;
- var c=document.querySelector('.ptabs [data-p="cert"]');if(c)setTimeout(function(){c.click();},0);
-});
-</script>
-
 </body>
 </html>
