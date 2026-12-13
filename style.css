@@ -1031,3 +1031,13 @@ footer .flinks a:hover{color:var(--accent)}
 #mentions .mentions h3{text-align:left;margin-top:24px}
 footer .fupd{font-size:.85rem;color:var(--muted);margin:10px 0 0}
 #cform{position:relative;overflow:hidden}
+/* Certifications : grille de cartes et en-tête L’Atelier RGPD */
+#certifications .certhead{display:flex;align-items:center;gap:16px;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:14px 18px;margin:8px 0 22px}
+#certifications .certlogo{background:#fff;border-radius:12px;padding:6px;display:inline-flex;flex:0 0 auto}
+#certifications .certlogo img{height:64px;width:auto;display:block}
+#certifications .certhead b{display:block;font:700 1.05rem var(--fh)}
+#certifications .certhead span{font-size:.9rem;color:var(--muted)}
+#tl-cert{display:grid!important;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px;position:relative;padding:0!important}
+#tl-cert::before{display:none!important}
+#tl-cert .ev2{width:auto!important;margin:0!important;padding:0!important;position:static!important}
+#tl-cert .ev2::before,#tl-cert .ev2::after{display:none!important}
