@@ -1041,3 +1041,103 @@ footer .fupd{font-size:.85rem;color:var(--muted);margin:10px 0 0}
 #tl-cert::before{display:none!important}
 #tl-cert .ev2{width:auto!important;margin:0!important;padding:0!important;position:static!important}
 #tl-cert .ev2::before,#tl-cert .ev2::after{display:none!important}
+/* Pied de page fixe, bouton retour au-dessus */
+footer{position:fixed!important;left:0;right:0;bottom:0;margin:0!important;max-width:none!important;z-index:60;background:var(--surface);border-top:1px solid var(--line);padding:8px 14px;text-align:center;font-size:.84rem;box-shadow:0 -6px 18px rgba(0,0,0,.18)}
+footer .flinks{display:inline-flex;flex-wrap:wrap;justify-content:center;gap:4px 14px;margin:2px 0 0}
+body{padding-bottom:64px}
+@media (max-width:700px){body{padding-bottom:112px}footer{font-size:.8rem}}
+#top-btn{bottom:88px!important}
+/* Veille : sommaire, articles dépliables */
+.vbref{background:var(--soft);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:10px 0 18px}
+.vbref p{margin:0 0 10px;line-height:1.5}
+.vsom{display:flex;flex-wrap:wrap;gap:8px}
+.vsom a{font-size:.85rem;padding:6px 12px;border-radius:999px;border:1px solid var(--accent);color:var(--accent);text-decoration:none}
+.vsom a:hover{background:var(--accent);color:var(--onaccent)}
+#veille .vart-long{padding:0;gap:0}
+.vdet{width:100%}
+.vdet summary{list-style:none;cursor:pointer;display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;padding:14px 18px}
+.vdet summary::-webkit-details-marker{display:none}
+.vdet summary::after{content:"+";margin-left:auto;font-size:1.3rem;color:var(--accent);line-height:1}
+.vdet[open] summary::after{content:"−"}
+.vdet .vt{font:700 1.02rem var(--fh);flex:1 1 60%}
+.vdet>p{padding:0 18px 6px;margin:0}
+.vdet>.vsrc{padding:4px 18px 16px}
+#veille h3[id]{scroll-margin-top:90px}
+/* À propos : présentation et BTS SIO côte à côte */
+.about .pres{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:28px;align-items:start}
+.about .btsbox{background:var(--soft);border:1px solid var(--line);border-radius:16px;padding:18px 20px}
+#bts-sio{padding:0!important;margin:0!important}
+#bts-sio h2{text-align:left!important;margin-top:0!important}
+#bts-sio h2::after{margin:10px 0 0!important}
+@media (max-width:800px){.about .pres{grid-template-columns:minmax(0,1fr)}}
+/* Veille : chaque thème dans son bloc opaque */
+.vgroup{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:18px 18px 6px;margin:0 0 18px}
+.vgroup>h3.abh{margin:0 0 14px}
+.vgroup .vart{background:var(--soft)}
+/* À propos : un seul grand bloc qui contient tout */
+.about{background:var(--surface)!important;border:1px solid var(--line)!important;border-radius:22px!important;padding:30px!important}
+.about>h2{margin-top:0!important}
+.about .pres{background:transparent!important;border:0!important;border-radius:0!important;padding:0!important;box-shadow:none!important}
+.about .btsbox{background:transparent!important;border:0!important;padding:0!important}
+#bts-sio h2{font-size:1.45rem!important;line-height:1.25!important}
+#bts-sio::before,#bts-sio::after{display:none!important}
+/* BTS SIO : SLAM et SISR côte à côte */
+#bts-sio .opts{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:12px!important}
+#bts-sio .opts .bloc{margin:0!important}
+#bts-sio .opts h3{font-size:1.1rem!important}
+@media (max-width:480px){#bts-sio .opts{gap:8px!important}#bts-sio .opts .bloc{padding:12px!important}#bts-sio .opts p,#bts-sio .opts li{font-size:.86rem!important}}
+/* À propos : présentation à gauche, BTS à droite, SLAM et SISR en pleine largeur dessous */
+.about .pres{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:24px 28px;align-items:start}
+.about .pres>div:first-child{grid-column:1;grid-row:1 / span 2}
+.about .btsbox{display:contents}
+#bts-sio{display:contents}
+#bts-sio>h2{grid-column:2;grid-row:1;margin:0!important}
+#bts-sio>.bloc{grid-column:2;grid-row:2;margin:0!important}
+#bts-sio .opts{grid-column:1 / -1;grid-row:3}
+@media (max-width:800px){
+ .about .pres{grid-template-columns:minmax(0,1fr)}
+ .about .pres>div:first-child,#bts-sio>h2,#bts-sio>.bloc,#bts-sio .opts{grid-column:1;grid-row:auto}
+}
+/* Veille : les trois thèmes côte à côte */
+.vthemes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;align-items:stretch;margin:0 0 18px}
+.vthemes>.vgroup{margin:0}
+.vthemes>.vgroup>h3.abh{font-size:1rem}
+@media (max-width:860px){.vthemes{grid-template-columns:minmax(0,1fr)}}
+/* Retirer le trait décoratif placé en haut des sections */
+main>section::before{display:none!important}
+/* Alignement cohérent : titres de section et textes d'introduction centrés (les textes longs des cartes restent à gauche) */
+main section:not(#mentions):not(#pdetail) h2,
+main section:not(#mentions):not(#pdetail) h3,
+main section:not(#mentions):not(#pdetail) .abh,
+main section:not(#mentions):not(#pdetail) h4.vsujet{text-align:center!important}
+#veille h4.vsujet{margin-left:auto;margin-right:auto}
+.vintro,.vbref p,#veille .vsujet+p{text-align:center!important;margin-left:auto!important;margin-right:auto!important}
+.vsom{justify-content:center}
+#bts-sio h2{text-align:center!important}
+/* Accueil : bloc centré dans la fenêtre, nom sur deux lignes */
+#accueil{min-height:calc(100svh - 150px);display:flex;flex-direction:column;justify-content:center;padding-top:24px!important;padding-bottom:24px!important}
+#accueil .hero{align-items:center}
+#accueil .hero>div:first-child{max-width:600px}
+#accueil .hero h1{font-size:clamp(2.2rem,4vw,3.1rem)!important;line-height:1.08!important;max-width:none!important}
+@media (max-width:700px){#accueil{min-height:auto}#accueil .hero>div:first-child{max-width:none}}
+/* Cohérence des cartes : texte centré, mêmes dimensions par famille */
+.card,.vart,.vdet,.acc,.ctile,.abexp article,.abgroups>div,.abtl li,.vbref,.vresume,.lcard,.certhead{text-align:center!important}
+.card,.vart,.acc,.ctile,.abexp article,.abgroups>div,.lcard{padding-left:22px!important;padding-right:22px!important}
+.vart,.acc,.ctile{align-items:center!important}
+.card ul,.vart ul,.abexp ul,.liste,.lcard ul{list-style:none!important;padding-left:0!important;text-align:center!important}
+.card li,.vart li,.abexp li,.liste li,.lcard li{text-align:center!important}
+#tl-formation .ev2,#tl-stage .ev2{width:100%!important;max-width:none!important}
+#tl-formation .card,#tl-stage .card{min-height:170px;display:flex;flex-direction:column;justify-content:center;align-items:center}
+.vgroup .vart-long{min-height:0}
+.vgroup .vdet summary{min-height:72px;justify-content:center}
+.vgroup .vdet summary .vt{flex:0 1 auto}
+.acc,.ctile{min-height:150px}
+.plist{align-items:stretch!important}
+.plist .lcard{height:100%}
+.vdet summary{text-align:center}
+/* Ajustements : cartes de parcours centrées et de taille régulière, projets et veille à hauteur égale */
+#tl-formation .ev2,#tl-stage .ev2{max-width:640px!important;margin-left:auto!important;margin-right:auto!important}
+#tl-formation .card,#tl-stage .card{min-height:230px}
+.plist{grid-auto-rows:1fr!important}
+.vgroup .vdet{min-height:110px}
+#tl-formation .ev2,#tl-stage .ev2{transform:none!important;position:relative!important;left:0!important;right:0!important;translate:none!important}
