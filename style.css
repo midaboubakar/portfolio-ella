@@ -1220,3 +1220,11 @@ body.sur-projets footer a[href*="github.com"]{display:none!important}
 #cform .rgpd span{position:static!important;display:block!important;flex:1 1 auto!important;width:auto!important;height:auto!important;opacity:1!important;clip:auto!important;overflow:visible!important;white-space:normal!important;padding:0!important;border:0!important;background:none!important;text-align:left!important;line-height:1.5!important}
 #cform .rgpd a{text-decoration:underline}
 #cform .rgpd span{font-weight:400!important}
+/* Filtre des projets par langage */
+.pfilter{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:0 auto 22px;max-width:640px}
+.pfilter button{font:inherit;font-size:.88rem;padding:7px 14px;border-radius:999px;border:1px solid var(--accent);background:transparent;color:var(--accent);cursor:pointer}
+.pfilter button:hover,.pfilter button:focus-visible{background:var(--accent);color:var(--onaccent)}
+.pfilter button[aria-pressed="true"]{background:var(--accent);color:var(--onaccent);font-weight:600}
+.plist .lcard[hidden]{display:none!important}
+/* À propos et Parcours : blocs transparents (contour fin conservé) */
+#profil .about,#parcours .pblock,#parcours .pdiv,#profil .btsbox{background:transparent!important}

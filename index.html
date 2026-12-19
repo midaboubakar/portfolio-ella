@@ -1077,5 +1077,21 @@ document.querySelectorAll(".vshot img").forEach(function(im){im.addEventListener
   if(c&&!c.checked){e.preventDefault();e.stopImmediatePropagation();var m=document.getElementById("cmsg");
    if(m)m.textContent="Cochez la case de consentement pour envoyer le message.";c.focus();}},true);})();
 </script>
+<script>
+/* Filtre des projets par langage (liste) */
+(function(){var liste=document.getElementById("plist");if(!liste)return;
+ var cartes=[].slice.call(liste.querySelectorAll(".lcard"));
+ var langues=[];cartes.forEach(function(c){var t=(c.querySelector(".tag")||{}).textContent;if(t&&langues.indexOf(t.trim())<0)langues.push(t.trim());});
+ langues.sort();
+ var bar=document.createElement("div");bar.className="pfilter";bar.setAttribute("role","group");bar.setAttribute("aria-label","Filtrer les projets par langage");
+ var noms=["Tous"].concat(langues);
+ noms.forEach(function(nom){var b=document.createElement("button");b.type="button";b.textContent=nom;b.setAttribute("aria-pressed",nom==="Tous"?"true":"false");
+  b.addEventListener("click",function(){
+   bar.querySelectorAll("button").forEach(function(x){x.setAttribute("aria-pressed",x===b?"true":"false");});
+   cartes.forEach(function(c){var t=((c.querySelector(".tag")||{}).textContent||"").trim();c.hidden=!(nom==="Tous"||t===nom);});
+  });bar.appendChild(b);});
+ liste.parentNode.insertBefore(bar,liste);
+})();
+</script>
 </body>
 </html>
