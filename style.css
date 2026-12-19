@@ -1190,3 +1190,33 @@ main section h2,main section h3,main section h4{text-align:center!important}
 .compitem{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
 .compitem h4{margin:0;font-size:.95rem;line-height:1.4}
 #pdetail .techs{display:flex!important;justify-content:center!important;flex-wrap:wrap!important;gap:10px 18px}
+/* Cartes projets : titre, description et bouton seulement ; le nom des technologies et les points clés sont dans la fiche projet */
+#projets .fc .meta,#projets .fc .liste,#projets .fc ul,.plist .lcard .meta,.plist .lcard .liste,.plist .lcard ul{display:none!important}
+/* Projets et compétences : vue liste seulement, sans carrousel ni bascule */
+#projets .seg,#projets .car,#projets .ring-scene,#competences .seg,#competences .car,#competences .ring-scene{display:none!important}
+/* Accessibilité : réduction des animations, contour de focus visible, titre d’accueil sur deux lignes */
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,summary:focus-visible{outline:2px solid var(--accent)!important;outline-offset:3px!important}
+#accueil .hero h1{font-size:clamp(2rem,3.4vw,2.7rem)!important}
+.car-hint{display:none!important}
+/* Sujet de veille : colonne de lecture, problématique mise en valeur, trois aspects reliés aux thèmes */
+.vgroup:has(#veille-sujet) h4.vsujet{font-size:1.2rem;margin:4px 0 16px}
+.vgroup:has(#veille-sujet) p{max-width:64ch;margin:0 auto 14px;line-height:1.7}
+.vgroup:has(#veille-sujet) p.vprob{background:var(--soft);border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin:8px auto 18px}
+.vgroup:has(#veille-sujet) p.vaspects{margin:0 auto 12px;font-weight:600}
+.vaxes{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:0 0 6px}
+.vaxes a{font-size:.88rem;padding:7px 14px;border-radius:999px;border:1px solid var(--accent);color:var(--accent);text-decoration:none}
+.vaxes a:hover,.vaxes a:focus-visible{background:var(--accent);color:var(--onaccent)}
+/* Page Projets : pas de lien GitHub dans la barre du bas (il reste sur les autres pages et dans les fiches projet) */
+body.sur-projets footer a[href*="github.com"]{display:none!important}
+/* Consentement RGPD dans le formulaire, titre principal des fiches projet */
+.rgpd{display:flex!important;gap:10px;align-items:flex-start;text-align:left!important;font-size:.9rem;margin:6px 0 14px;cursor:pointer}
+.rgpd input{margin-top:4px;flex:0 0 auto}
+#pdetail h1.l{font-size:clamp(1.7rem,3vw,2.3rem);line-height:1.2;margin:12px 0 8px;letter-spacing:0}
+#pdetail h1.l::after{content:"";display:block;width:56px;height:3px;background:var(--accent);margin:10px auto 0;border-radius:2px}
+/* Consentement RGPD : texte et case bien visibles */
+#cform .rgpd{display:flex!important;position:relative!important;width:100%!important;align-items:flex-start!important;gap:10px!important;text-align:left!important;font-size:.9rem!important;margin:6px 0 14px!important;cursor:pointer!important;opacity:1!important}
+#cform .rgpd input[type=checkbox]{position:static!important;display:inline-block!important;width:18px!important;height:18px!important;margin:2px 0 0!important;flex:0 0 18px!important;opacity:1!important;clip:auto!important;appearance:auto!important}
+#cform .rgpd span{position:static!important;display:block!important;flex:1 1 auto!important;width:auto!important;height:auto!important;opacity:1!important;clip:auto!important;overflow:visible!important;white-space:normal!important;padding:0!important;border:0!important;background:none!important;text-align:left!important;line-height:1.5!important}
+#cform .rgpd a{text-decoration:underline}
+#cform .rgpd span{font-weight:400!important}
