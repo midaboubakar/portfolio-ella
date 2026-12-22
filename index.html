@@ -22,7 +22,7 @@
   <button type="button" id="menu-btn" class="menubtn" aria-expanded="false" aria-controls="menu-nav" aria-label="Ouvrir le menu"><span></span><span></span><span></span></button>
   <nav id="menu-nav" aria-label="Navigation principale"><a href="#accueil">Accueil</a><a href="#profil">À propos de moi</a><a href="#parcours">Parcours</a><a href="#certifications">Certifications</a><a href="#competences">Compétences</a><a href="#projets">Projets</a><a href="#veille">Veille</a>
     
-    <a href="#contact">Contact</a>
+    <a href="#autres">Autres</a><a href="#contact">Contact</a>
   </nav>
   <button id="theme" class="iconbtn" type="button" aria-label="Changer de thème"></button>
 </header>
@@ -31,7 +31,7 @@
   <div class="hero">
     <div>
       <h1>Ella Midjiyawa <span class="ac">Mohamadou Aboubakar</span></h1>
-      <p class="titre">Étudiant en BTS SIO option SLAM · développement web et API</p>
+      <p class="titre">Étudiant en BTS SIO option SLAM</p>
       <div class="defn"><p><b>BTS SIO</b> : Services Informatiques aux Organisations.</p><p><b>Option SLAM</b> : Solutions logicielles et applications métiers : la spécialité centrée sur la conception, le développement et la maintenance d’applications.</p></div>
       <a class="btn" href="#projets">Voir mes projets</a><a class="btn ghost" href="#contact">Me contacter</a>
       
@@ -116,7 +116,7 @@
     <div class="car"><button class="car-btn prev" type="button" aria-label="Projet précédent">‹</button><div class="ring-scene"><div class="ring" id="projets-grid" aria-label="Carrousel 360° de réalisations"></div></div><button class="car-btn next" type="button" aria-label="Projet suivant">›</button></div>
     <div class="car-foot"><span class="car-n" id="car-n"></span><div class="car-dots" id="car-dots"></div></div>
     <div class="plist" id="plist" hidden></div>
-    <p class="syn-cta"><a class="btn ghost" href="#synthese">Voir le tableau de synthèse</a></p>
+    
   </section>
 
   <section id="veille">
@@ -154,7 +154,8 @@
 <div class="vresume"><p><b>En résumé :</b> je relis et je teste le code généré par l’IA, je vérifie les droits d’accès et la logique métier, je mets à jour dès qu’un correctif sort, et je ne laisse jamais de secret dans un prompt ou un dépôt.</p></div>
 </section>
 
-  <section id="contact"><div class="cpanel"><h2>Me contacter</h2>
+  <section id="autres" data-pid="autres" hidden><h2>Autres</h2><div class="vgroup"><h3 class="abh">Tableau de synthèse</h3><p class="syn-cta"><a class="btn ghost" href="#synthese">Voir le tableau de synthèse</a></p></div></section>
+<section id="contact"><div class="cpanel"><h2>Me contacter</h2>
     <div class="cwrap">
       <div class="cinfo"><p class="ctitle">Écrivez-moi pour une question ou un projet.</p></div>
       <div class="crow">
@@ -191,7 +192,6 @@
 <div id="toast" role="status" aria-live="polite"></div>
 <footer>© 2026 Ella Midjiyawa Mohamadou Aboubakar · <nav class="flinks" aria-label="Liens utiles"><a href="#cv">Mon CV</a><a href="#synthese">Tableau de synthèse</a><a href="#bts-sio">BTS SIO</a><a href="#mentions">Mentions légales</a><a href="https://github.com/midaboubakar" target="_blank" rel="noopener noreferrer">GitHub</a></nav></footer>
 
-<button type="button" id="top-btn" class="themebtn" aria-label="Retour en haut" hidden>Haut de page</button>
 <dialog id="sdlg" class="wide" aria-label="Tableau de synthèse">
   <button type="button" class="cvx" id="s-x" aria-label="Fermer">×</button>
   <div id="s-a" class="cvchoice"><div class="phbox" id="s-ph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg><b>Tableau de synthèse</b><span>PDF à ajouter</span></div><img id="s-thumb" alt="Aperçu du tableau de synthèse" hidden><div><h3>Tableau de synthèse</h3><p class="meta">Choisissez une option :</p><button type="button" class="btn" id="s-big">Voir en grand</button><button type="button" class="btn ghost s-dl">Télécharger le PDF</button></div></div>
@@ -335,10 +335,10 @@ function spy(){
  var y=window.scrollY+120,cur="accueil";
  secs.forEach(function(s){if(s.offsetTop<=y)cur=M[s.id]||s.id;});
  nl.forEach(function(a){var on=a.getAttribute("href")==="#"+cur;a.classList.toggle("act",on);if(on)a.setAttribute("aria-current","true");else a.removeAttribute("aria-current");});
- tb.hidden=window.scrollY<600;
+ if(tb)tb.hidden=false;
 }
 window.addEventListener("scroll",spy,{passive:true});spy();
-tb.onclick=function(){window.scrollTo({top:0});};
+if(tb)tb.onclick=function(){window.scrollTo({top:0});};
 
 /* Finitions : barre de progression, apparition, compteurs */
 (function(){
@@ -718,7 +718,7 @@ document.querySelectorAll(".shot[data-shot]").forEach(function(f){
 (function(){
  document.querySelectorAll(".acts").forEach(function(a){var b=a.querySelector("[data-att]"),k=b&&b.dataset.att;if(!(ATT[k]||ATTIMG[k]))a.hidden=true;});
  document.querySelectorAll(".cert").forEach(function(c){if(!CERT[c.dataset.cert])c.hidden=true;});
- if(!SYNPDF)document.querySelectorAll('a[href="#synthese"],.syn-cta').forEach(function(e){e.hidden=true;});
+ if(!SYNPDF)document.querySelectorAll('footer a[href="#synthese"]').forEach(function(e){e.hidden=true;});
 })();
 
 /* Thème */
@@ -992,7 +992,7 @@ document.addEventListener("click",function(e){
  /* 3. identifiants de page */
  var map={accueil:"accueil",profil:"profil",parcours:"parcours",certifications:"certifications",competences:"competences",projets:"projets",veille:"veille",contact:"contact"};
  Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)el.setAttribute("data-pid",map[id]);});
- var PAGES=["accueil","profil","parcours","certifications","competences","projets","veille","contact","mentions"];
+ var PAGES=["accueil","profil","parcours","certifications","competences","projets","veille","autres","contact","mentions"];
  var ALIAS={"bts-sio":"profil","cv":null,"synthese":null};
  function pageOf(h){
   if(!h)return "accueil";
